@@ -1,118 +1,72 @@
-# 🎰 Offline Casino
+# Offline Casino
 
-A free, offline casino game collection built with React and Vite. Play 15 different casino games with virtual currency - no real money involved!
+> [!CAUTION]
+> **Archived / Unmaintained:** Offline Casino is no longer actively maintained. The static build remains hosted at [casino.piotrunius.dev](https://casino.piotrunius.dev/) as a reference.
 
-![License](https://img.shields.io/badge/license-MIT-blue.svg)
-![React](https://img.shields.io/badge/React-18-61DAFB?logo=react)
-![Vite](https://img.shields.io/badge/Vite-5-646CFF?logo=vite)
+Offline Casino is a client-side collection of 18 casino and arcade games built with React, TypeScript, Vite, and Tailwind CSS. All gameplay uses virtual currency stored locally in the browser with no registration or real-money transactions.
 
-## 🎮 Games Included
+## Features
 
-| Game | Description | House Edge |
-|------|-------------|------------|
-| 🃏 **Blackjack** | Beat the dealer by getting closer to 21 | 0.5% |
-| 🎲 **Dice** | Roll over or under your target number | 2% |
-| 🎰 **Slots** | Spin reels for matching symbols | 3-5% |
-| 🚀 **Crash** | Cash out before the multiplier crashes | 3% |
-| 💣 **Mines** | Find gems while avoiding mines | 3% |
-| ⬆️ **Hi-Lo** | Predict the next card high or low | 3% |
-| 🗼 **Tower** | Climb the tower without hitting traps | 3% |
-| 🎯 **Limbo** | Hit your target multiplier | 2% |
-| 🪙 **Coin Flip** | Simple 50/50 heads or tails | 2% |
-| 🔢 **Keno** | Pick numbers and match the draw | 2% |
-| 🎴 **Baccarat** | Bet on player, banker or tie | 1.06% |
-| 🐉 **Dragon Tiger** | Bet on dragon or tiger to win | 2.5% |
-| 🎥 **Video Poker** | Hold cards to make winning hands | 2% |
-| 🎲 **Sic Bo** | Bet on three dice outcomes | 2.8% |
-| 🃏 **3 Card Poker** | Beat the dealer with 3 cards | 3.4% |
+- Includes 18 playable games across card, dice, crash, and instant-win categories.
+- Runs completely client-side with offline PWA caching (`vite-plugin-pwa`) and `localStorage` persistence for balance, history, and statistics.
+- Supports progress export/import, synthesized Web Audio sound effects, and responsive dark-theme layouts.
 
-## ✨ Features
+## Games
 
-- **19 unique casino games** - Variety of card, dice, and slot games
-- **Virtual currency** - No real money involved
-- **No registration required** - Start playing immediately
-- **Works offline** - Play anytime, anywhere
-- **Progress saves locally** - Your balance and stats persist
-- **Provably fair** - Transparent game mechanics
-- **Sound effects** - Immersive audio experience
-- **Responsive design** - Works on desktop and mobile
-- **Dark theme** - Easy on the eyes
+| Game | Category | Description |
+| :--- | :--- | :--- |
+| Blackjack | Cards | Beat the dealer by reaching closer to 21 without busting |
+| Baccarat | Cards | Bet on player, banker, or tie |
+| Dragon Tiger | Cards | Predict whether Dragon or Tiger draws the higher card |
+| 3 Card Poker | Cards | Beat the dealer with a three-card poker hand |
+| Video Poker | Cards | Hold and draw cards to form winning poker hands |
+| War | Cards | Classic high-card head-to-head comparison |
+| HiLo | Cards | Predict whether the next card is higher or lower |
+| Dice | Dice / Number | Roll over or under a configurable target threshold |
+| Sicbo | Dice / Number | Bet on three-dice roll combinations |
+| Keno | Dice / Number | Pick numbers and match the automated draw |
+| Limbo | Multiplier | Target a custom multiplier threshold |
+| Crash | Multiplier | Cash out before the rising multiplier crashes |
+| Mines | Grid | Uncover safe tiles while avoiding hidden mines |
+| Tower | Grid | Climb levels without hitting trap tiles |
+| Coin Flip | Instant | Classic 50/50 heads or tails wager |
+| Slots | Instant | Spin reels for matching symbol combinations |
+| Scratch Cards | Instant | Reveal hidden tiles for instant multiplier payouts |
+| Tic Tac Toe | Arcade | Classic 3x3 board against virtual stakes |
 
-## 🚀 Getting Started
-
-### Prerequisites
+## Requirements
 
 - Node.js 18+
-- npm or yarn
+- npm
 
-### Installation
+## Local development
 
 ```bash
-# Clone the repository
-git clone https://github.com/Piotrunius/OfflineCasino.git
-
-# Navigate to project directory
-cd OfflineCasino
-
-# Install dependencies
+git clone https://github.com/Piotrunius/Offline-Casino.git
+cd Offline-Casino
 npm install
-
-# Start development server
 npm run dev
 ```
 
-### Build for Production
+Build the production bundle and run tests:
 
 ```bash
 npm run build
+npm run test
 ```
 
-The built files will be in the `dist` folder.
+## Tech stack
 
-## 🎯 How to Play
+- **React 18** and **TypeScript** — UI components and game logic
+- **Vite** and **vite-plugin-pwa** — bundling and offline service worker generation
+- **Tailwind CSS** and **Framer Motion** — styling and animations
+- **Vitest** — unit tests
 
-1. **Start with $10,000** virtual currency
-2. **Choose a game** from the sidebar or dashboard
-3. **Place your bet** using the bet controls
-4. **Play and win!** Your balance updates automatically
-5. **Track your stats** on the dashboard
+## Disclaimer
 
-## 🛠️ Tech Stack
+> [!NOTE]
+> This is a **free virtual-currency simulation** created solely for entertainment and educational purposes. No real money is accepted, wagered, or paid out. If you or someone you know is experiencing gambling-related harm, support is available via [BeGambleAware.org](https://www.begambleaware.org/) or GamCare (`0808 8020 133`).
 
-- **React 18** - UI framework
-- **Vite** - Build tool
-- **TailwindCSS** - Styling
-- **LocalStorage** - Data persistence
+## License
 
-## ⚠️ Disclaimer
-
-This is a **free entertainment application**. No real money is involved in any way.
-
-This application is designed for **educational and entertainment purposes only**. It is not intended to promote or encourage gambling.
-
-If you or someone you know has a gambling problem, please seek help:
-- 🇺🇸 National Problem Gambling Helpline: 1-800-522-4700
-- 🇬🇧 GamCare: 0808 8020 133
-- 🌐 [BeGambleAware.org](https://www.begambleaware.org/)
-
-## 📄 License
-
-This project is licensed under the MIT License - see the [LICENSE](LICENSE) file for details.
-
-## 👤 Author
-
-**Piotrunius**
-
-- Website: [piotrunius.dev](https://piotrunius.dev/)
-- GitHub: [@Piotrunius](https://github.com/Piotrunius)
-
-## 🙏 Acknowledgments
-
-- Inspired by various online casino platforms
-- Built with love for the gaming community
-
----
-
-<p align="center">
-  Made with ❤️ by <a href="https://piotrunius.dev/">Piotrunius</a>
-</p>
+Offline Casino was created by [@Piotrunius](https://github.com/Piotrunius) and released under the [MIT License](LICENSE).
