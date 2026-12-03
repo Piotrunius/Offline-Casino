@@ -258,7 +258,7 @@ export default function Dashboard({ onSelectGame }) {
         <div className="mt-6 pt-4 border-t border-gray-700 animate-fade-in">
           <div className="flex flex-col md:flex-row md:items-center md:justify-between gap-2 text-sm text-gray-500">
             <div>
-              © 2025-{new Date().getFullYear()} <a href="https://piotrunius.github.io/" target="_blank" rel="noopener noreferrer" className="text-cyan-400 hover:text-cyan-300 transition-colors">Piotrunius</a>. All rights reserved.
+              © 2025-{new Date().getFullYear()} <a href="https://piotrunius.dev/" target="_blank" rel="noopener noreferrer" className="text-cyan-400 hover:text-cyan-300 transition-colors">Piotrunius</a>. All rights reserved.
             </div>
             <div className="flex items-center gap-2">
               <span>Licensed under</span>

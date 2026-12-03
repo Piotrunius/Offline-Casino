@@ -103,7 +103,7 @@ This project is licensed under the MIT License - see the [LICENSE](LICENSE) file
 
 **Piotrunius**
 
-- Website: [piotrunius.github.io](https://piotrunius.github.io/)
+- Website: [piotrunius.dev](https://piotrunius.dev/)
 - GitHub: [@Piotrunius](https://github.com/Piotrunius)
 
 ## 🙏 Acknowledgments
@@ -114,5 +114,5 @@ This project is licensed under the MIT License - see the [LICENSE](LICENSE) file
 ---
 
 <p align="center">
-  Made with ❤️ by <a href="https://piotrunius.github.io/">Piotrunius</a>
+  Made with ❤️ by <a href="https://piotrunius.dev/">Piotrunius</a>
 </p>
